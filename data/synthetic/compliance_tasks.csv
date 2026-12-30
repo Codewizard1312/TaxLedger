@@ -1,0 +1,501 @@
+task_id,firm_id,title,due_date,priority,status
+TASK-0001,FIRM-001,Form 16 Verification,2026-08-31,Low,In Progress
+TASK-0002,FIRM-002,Advance Tax Follow-up,2027-03-22,Low,In Progress
+TASK-0003,FIRM-003,AIS Discrepancy Review,2026-10-13,High,Open
+TASK-0004,FIRM-004,Form 16 Verification,2026-09-06,High,Open
+TASK-0005,FIRM-005,Client Approval Pending,2026-06-16,High,Completed
+TASK-0006,FIRM-006,Client Approval Pending,2027-03-06,Low,In Progress
+TASK-0007,FIRM-007,Form 16 Verification,2026-12-10,High,In Progress
+TASK-0008,FIRM-008,Form 16 Verification,2026-09-29,Medium,Completed
+TASK-0009,FIRM-009,Client Approval Pending,2026-09-13,Low,In Progress
+TASK-0010,FIRM-010,Form 16 Verification,2027-02-18,Low,Completed
+TASK-0011,FIRM-011,Form 16 Verification,2027-01-04,Medium,Completed
+TASK-0012,FIRM-012,AIS Discrepancy Review,2026-12-14,Medium,Completed
+TASK-0013,FIRM-013,Form 16 Verification,2027-01-23,Medium,Completed
+TASK-0014,FIRM-014,Client Approval Pending,2026-06-30,Medium,In Progress
+TASK-0015,FIRM-015,Advance Tax Follow-up,2027-03-25,Medium,Open
+TASK-0016,FIRM-016,AIS Discrepancy Review,2027-02-04,High,Completed
+TASK-0017,FIRM-017,Client Approval Pending,2026-10-16,Medium,Open
+TASK-0018,FIRM-018,Form 16 Verification,2026-09-02,High,In Progress
+TASK-0019,FIRM-019,Tax Audit Checklist,2027-02-02,Low,Completed
+TASK-0020,FIRM-020,Tax Audit Checklist,2026-07-15,High,In Progress
+TASK-0021,FIRM-021,AIS Discrepancy Review,2026-07-05,High,Open
+TASK-0022,FIRM-022,Advance Tax Follow-up,2026-07-13,Medium,Completed
+TASK-0023,FIRM-023,AIS Discrepancy Review,2026-08-08,Medium,Completed
+TASK-0024,FIRM-024,Client Approval Pending,2027-03-25,Medium,In Progress
+TASK-0025,FIRM-025,AIS Discrepancy Review,2026-07-10,Medium,Completed
+TASK-0026,FIRM-026,Form 16 Verification,2027-03-09,Medium,Open
+TASK-0027,FIRM-027,Form 16 Verification,2026-07-20,Medium,Completed
+TASK-0028,FIRM-028,Advance Tax Follow-up,2026-09-23,High,In Progress
+TASK-0029,FIRM-029,Client Approval Pending,2026-06-26,High,Open
+TASK-0030,FIRM-030,AIS Discrepancy Review,2026-07-22,Low,Completed
+TASK-0031,FIRM-031,Tax Audit Checklist,2026-10-05,Medium,Open
+TASK-0032,FIRM-032,Tax Audit Checklist,2027-03-23,Medium,In Progress
+TASK-0033,FIRM-033,Tax Audit Checklist,2027-02-24,High,In Progress
+TASK-0034,FIRM-034,Form 16 Verification,2026-07-29,Low,Completed
+TASK-0035,FIRM-035,Client Approval Pending,2027-01-04,Low,In Progress
+TASK-0036,FIRM-036,Client Approval Pending,2027-01-28,High,Completed
+TASK-0037,FIRM-037,Tax Audit Checklist,2026-09-07,Medium,In Progress
+TASK-0038,FIRM-038,Advance Tax Follow-up,2026-10-23,Medium,Open
+TASK-0039,FIRM-039,Tax Audit Checklist,2026-07-02,Low,Open
+TASK-0040,FIRM-040,Advance Tax Follow-up,2027-02-04,Low,Completed
+TASK-0041,FIRM-041,Form 16 Verification,2027-04-01,Medium,In Progress
+TASK-0042,FIRM-042,AIS Discrepancy Review,2026-11-10,High,Completed
+TASK-0043,FIRM-043,AIS Discrepancy Review,2027-02-17,Medium,Completed
+TASK-0044,FIRM-044,Tax Audit Checklist,2026-07-22,High,Open
+TASK-0045,FIRM-045,Client Approval Pending,2026-11-03,High,Completed
+TASK-0046,FIRM-046,Form 16 Verification,2027-02-12,High,Completed
+TASK-0047,FIRM-047,Advance Tax Follow-up,2026-09-07,High,Completed
+TASK-0048,FIRM-048,Form 16 Verification,2026-07-11,High,Open
+TASK-0049,FIRM-049,AIS Discrepancy Review,2027-01-26,Low,Completed
+TASK-0050,FIRM-050,Tax Audit Checklist,2026-12-08,High,Completed
+TASK-0051,FIRM-051,Client Approval Pending,2026-08-28,High,Completed
+TASK-0052,FIRM-052,Client Approval Pending,2026-12-06,Medium,Open
+TASK-0053,FIRM-053,Advance Tax Follow-up,2026-11-27,High,Completed
+TASK-0054,FIRM-054,Form 16 Verification,2026-08-11,High,In Progress
+TASK-0055,FIRM-055,Form 16 Verification,2027-03-22,High,Completed
+TASK-0056,FIRM-056,Form 16 Verification,2026-08-18,Medium,Open
+TASK-0057,FIRM-057,AIS Discrepancy Review,2026-11-22,Low,Open
+TASK-0058,FIRM-058,Tax Audit Checklist,2026-12-22,Low,Open
+TASK-0059,FIRM-059,Client Approval Pending,2027-03-02,Low,Completed
+TASK-0060,FIRM-060,AIS Discrepancy Review,2026-09-09,Low,In Progress
+TASK-0061,FIRM-061,Client Approval Pending,2026-08-03,High,Open
+TASK-0062,FIRM-062,Form 16 Verification,2026-11-24,High,Completed
+TASK-0063,FIRM-063,AIS Discrepancy Review,2027-03-14,Medium,Open
+TASK-0064,FIRM-064,Advance Tax Follow-up,2027-02-21,High,Open
+TASK-0065,FIRM-065,AIS Discrepancy Review,2026-09-14,High,Open
+TASK-0066,FIRM-066,Form 16 Verification,2027-01-15,Low,Open
+TASK-0067,FIRM-067,Form 16 Verification,2026-09-29,Low,In Progress
+TASK-0068,FIRM-068,Form 16 Verification,2026-10-09,High,In Progress
+TASK-0069,FIRM-069,Advance Tax Follow-up,2027-03-10,Low,In Progress
+TASK-0070,FIRM-070,Form 16 Verification,2026-10-31,High,In Progress
+TASK-0071,FIRM-071,Advance Tax Follow-up,2027-01-24,Medium,Completed
+TASK-0072,FIRM-072,Client Approval Pending,2027-02-23,Low,Completed
+TASK-0073,FIRM-073,Advance Tax Follow-up,2026-12-30,Low,Completed
+TASK-0074,FIRM-074,AIS Discrepancy Review,2026-11-06,High,Open
+TASK-0075,FIRM-075,Tax Audit Checklist,2026-12-21,Medium,In Progress
+TASK-0076,FIRM-076,AIS Discrepancy Review,2026-11-27,Low,Open
+TASK-0077,FIRM-077,Tax Audit Checklist,2027-01-16,Medium,Open
+TASK-0078,FIRM-078,Tax Audit Checklist,2026-06-27,High,In Progress
+TASK-0079,FIRM-079,Advance Tax Follow-up,2026-06-20,High,In Progress
+TASK-0080,FIRM-080,AIS Discrepancy Review,2026-07-31,High,Open
+TASK-0081,FIRM-081,AIS Discrepancy Review,2026-11-11,Low,In Progress
+TASK-0082,FIRM-082,Advance Tax Follow-up,2026-09-30,Medium,Completed
+TASK-0083,FIRM-083,Client Approval Pending,2026-08-26,Medium,In Progress
+TASK-0084,FIRM-084,Form 16 Verification,2026-08-24,Medium,Open
+TASK-0085,FIRM-085,AIS Discrepancy Review,2026-10-15,Medium,Open
+TASK-0086,FIRM-086,Tax Audit Checklist,2026-10-22,Low,Open
+TASK-0087,FIRM-087,Tax Audit Checklist,2027-03-13,Low,Open
+TASK-0088,FIRM-088,Form 16 Verification,2026-06-26,Low,Completed
+TASK-0089,FIRM-089,Advance Tax Follow-up,2027-03-11,Low,In Progress
+TASK-0090,FIRM-090,Tax Audit Checklist,2026-08-08,Low,Completed
+TASK-0091,FIRM-091,Client Approval Pending,2026-07-19,Low,In Progress
+TASK-0092,FIRM-092,Client Approval Pending,2027-02-02,Low,In Progress
+TASK-0093,FIRM-093,AIS Discrepancy Review,2026-06-17,High,Completed
+TASK-0094,FIRM-094,AIS Discrepancy Review,2026-06-26,Low,Completed
+TASK-0095,FIRM-095,Client Approval Pending,2026-10-09,Low,Open
+TASK-0096,FIRM-096,Form 16 Verification,2027-01-04,High,Open
+TASK-0097,FIRM-097,Advance Tax Follow-up,2026-10-28,Medium,In Progress
+TASK-0098,FIRM-098,Client Approval Pending,2026-10-12,Low,Completed
+TASK-0099,FIRM-099,AIS Discrepancy Review,2026-11-08,Low,In Progress
+TASK-0100,FIRM-100,AIS Discrepancy Review,2027-02-01,Low,Open
+TASK-0101,FIRM-001,AIS Discrepancy Review,2026-09-28,High,Open
+TASK-0102,FIRM-002,Tax Audit Checklist,2026-08-17,Low,Completed
+TASK-0103,FIRM-003,AIS Discrepancy Review,2026-09-25,Low,Completed
+TASK-0104,FIRM-004,Tax Audit Checklist,2027-02-19,Medium,In Progress
+TASK-0105,FIRM-005,Tax Audit Checklist,2026-12-22,Medium,Completed
+TASK-0106,FIRM-006,Tax Audit Checklist,2026-10-14,Medium,Open
+TASK-0107,FIRM-007,AIS Discrepancy Review,2027-03-16,Medium,Completed
+TASK-0108,FIRM-008,Form 16 Verification,2026-11-30,High,Open
+TASK-0109,FIRM-009,Client Approval Pending,2027-04-10,High,In Progress
+TASK-0110,FIRM-010,Form 16 Verification,2027-02-20,Medium,Open
+TASK-0111,FIRM-011,Tax Audit Checklist,2026-07-04,Medium,In Progress
+TASK-0112,FIRM-012,Form 16 Verification,2026-07-08,Low,Open
+TASK-0113,FIRM-013,AIS Discrepancy Review,2027-04-04,Low,In Progress
+TASK-0114,FIRM-014,Advance Tax Follow-up,2026-09-03,Low,In Progress
+TASK-0115,FIRM-015,Form 16 Verification,2026-08-31,High,In Progress
+TASK-0116,FIRM-016,Form 16 Verification,2026-11-18,Medium,In Progress
+TASK-0117,FIRM-017,Tax Audit Checklist,2026-09-07,Medium,Completed
+TASK-0118,FIRM-018,Tax Audit Checklist,2027-01-20,Medium,Completed
+TASK-0119,FIRM-019,Tax Audit Checklist,2026-12-28,High,In Progress
+TASK-0120,FIRM-020,Tax Audit Checklist,2027-04-06,Low,In Progress
+TASK-0121,FIRM-021,Tax Audit Checklist,2027-01-09,High,Completed
+TASK-0122,FIRM-022,Client Approval Pending,2027-02-08,Medium,Open
+TASK-0123,FIRM-023,Tax Audit Checklist,2026-08-10,Medium,Completed
+TASK-0124,FIRM-024,AIS Discrepancy Review,2027-04-08,High,Open
+TASK-0125,FIRM-025,Client Approval Pending,2027-01-09,High,Completed
+TASK-0126,FIRM-026,Client Approval Pending,2026-08-18,High,Open
+TASK-0127,FIRM-027,Advance Tax Follow-up,2026-11-29,Low,In Progress
+TASK-0128,FIRM-028,Tax Audit Checklist,2027-03-02,High,Completed
+TASK-0129,FIRM-029,Tax Audit Checklist,2027-01-05,High,In Progress
+TASK-0130,FIRM-030,Advance Tax Follow-up,2027-02-28,Medium,Completed
+TASK-0131,FIRM-031,Advance Tax Follow-up,2027-01-20,Low,Completed
+TASK-0132,FIRM-032,Form 16 Verification,2027-03-31,High,In Progress
+TASK-0133,FIRM-033,Form 16 Verification,2027-03-03,Medium,Completed
+TASK-0134,FIRM-034,AIS Discrepancy Review,2026-12-26,Medium,Open
+TASK-0135,FIRM-035,Advance Tax Follow-up,2026-09-16,Medium,Open
+TASK-0136,FIRM-036,Form 16 Verification,2026-07-02,Low,Open
+TASK-0137,FIRM-037,AIS Discrepancy Review,2026-08-09,Low,Completed
+TASK-0138,FIRM-038,Tax Audit Checklist,2026-06-22,High,Open
+TASK-0139,FIRM-039,Client Approval Pending,2027-02-24,High,In Progress
+TASK-0140,FIRM-040,Form 16 Verification,2027-01-06,High,In Progress
+TASK-0141,FIRM-041,Advance Tax Follow-up,2026-12-01,Low,In Progress
+TASK-0142,FIRM-042,Form 16 Verification,2027-03-09,High,Open
+TASK-0143,FIRM-043,Form 16 Verification,2026-10-17,High,In Progress
+TASK-0144,FIRM-044,Client Approval Pending,2027-02-22,Medium,Open
+TASK-0145,FIRM-045,Form 16 Verification,2026-07-27,Low,Completed
+TASK-0146,FIRM-046,Advance Tax Follow-up,2027-04-08,High,Completed
+TASK-0147,FIRM-047,Advance Tax Follow-up,2026-07-12,High,Completed
+TASK-0148,FIRM-048,Advance Tax Follow-up,2027-02-20,Medium,Completed
+TASK-0149,FIRM-049,Advance Tax Follow-up,2026-11-24,High,In Progress
+TASK-0150,FIRM-050,Form 16 Verification,2027-02-27,Medium,Completed
+TASK-0151,FIRM-051,AIS Discrepancy Review,2026-10-30,Low,In Progress
+TASK-0152,FIRM-052,Advance Tax Follow-up,2026-10-15,Medium,In Progress
+TASK-0153,FIRM-053,Advance Tax Follow-up,2027-01-30,Medium,In Progress
+TASK-0154,FIRM-054,AIS Discrepancy Review,2026-09-28,Low,Completed
+TASK-0155,FIRM-055,Tax Audit Checklist,2027-04-09,High,In Progress
+TASK-0156,FIRM-056,Client Approval Pending,2026-12-14,High,In Progress
+TASK-0157,FIRM-057,AIS Discrepancy Review,2026-12-16,High,In Progress
+TASK-0158,FIRM-058,AIS Discrepancy Review,2027-01-07,Low,Open
+TASK-0159,FIRM-059,Tax Audit Checklist,2027-01-03,Low,Completed
+TASK-0160,FIRM-060,Client Approval Pending,2027-04-09,Medium,Open
+TASK-0161,FIRM-061,Form 16 Verification,2026-11-05,Medium,Completed
+TASK-0162,FIRM-062,Form 16 Verification,2026-07-18,High,In Progress
+TASK-0163,FIRM-063,AIS Discrepancy Review,2026-08-08,High,Completed
+TASK-0164,FIRM-064,Advance Tax Follow-up,2026-12-19,Medium,Open
+TASK-0165,FIRM-065,Form 16 Verification,2026-07-15,Medium,In Progress
+TASK-0166,FIRM-066,AIS Discrepancy Review,2026-11-06,Medium,Open
+TASK-0167,FIRM-067,Tax Audit Checklist,2026-08-22,Medium,Completed
+TASK-0168,FIRM-068,Client Approval Pending,2026-06-15,Medium,Completed
+TASK-0169,FIRM-069,Advance Tax Follow-up,2027-03-09,High,Completed
+TASK-0170,FIRM-070,AIS Discrepancy Review,2026-08-29,Medium,Open
+TASK-0171,FIRM-071,AIS Discrepancy Review,2026-12-07,Medium,Open
+TASK-0172,FIRM-072,Tax Audit Checklist,2026-10-15,Medium,Open
+TASK-0173,FIRM-073,Advance Tax Follow-up,2026-08-09,Low,In Progress
+TASK-0174,FIRM-074,Client Approval Pending,2026-09-12,Medium,Completed
+TASK-0175,FIRM-075,Tax Audit Checklist,2026-09-13,Low,Open
+TASK-0176,FIRM-076,Client Approval Pending,2027-02-09,High,In Progress
+TASK-0177,FIRM-077,Tax Audit Checklist,2026-07-27,Low,Open
+TASK-0178,FIRM-078,Form 16 Verification,2026-11-08,High,Open
+TASK-0179,FIRM-079,AIS Discrepancy Review,2027-03-08,High,In Progress
+TASK-0180,FIRM-080,Advance Tax Follow-up,2026-07-02,Medium,Completed
+TASK-0181,FIRM-081,Tax Audit Checklist,2026-08-13,Medium,Open
+TASK-0182,FIRM-082,Client Approval Pending,2027-02-24,Low,Completed
+TASK-0183,FIRM-083,AIS Discrepancy Review,2027-01-31,Low,Open
+TASK-0184,FIRM-084,Client Approval Pending,2026-12-26,Low,Open
+TASK-0185,FIRM-085,Client Approval Pending,2026-07-24,Medium,In Progress
+TASK-0186,FIRM-086,Client Approval Pending,2027-01-25,Low,Completed
+TASK-0187,FIRM-087,Form 16 Verification,2026-08-11,High,Completed
+TASK-0188,FIRM-088,Advance Tax Follow-up,2026-09-09,Low,In Progress
+TASK-0189,FIRM-089,Tax Audit Checklist,2026-11-01,High,In Progress
+TASK-0190,FIRM-090,Client Approval Pending,2026-10-15,Medium,In Progress
+TASK-0191,FIRM-091,Advance Tax Follow-up,2027-03-14,High,Open
+TASK-0192,FIRM-092,Client Approval Pending,2027-03-27,Medium,In Progress
+TASK-0193,FIRM-093,Tax Audit Checklist,2026-08-20,Low,In Progress
+TASK-0194,FIRM-094,AIS Discrepancy Review,2026-11-16,Medium,Completed
+TASK-0195,FIRM-095,Client Approval Pending,2027-04-03,Medium,Open
+TASK-0196,FIRM-096,Advance Tax Follow-up,2026-06-25,Low,Open
+TASK-0197,FIRM-097,Form 16 Verification,2026-11-26,Medium,Completed
+TASK-0198,FIRM-098,Form 16 Verification,2026-12-07,Medium,Completed
+TASK-0199,FIRM-099,Client Approval Pending,2026-07-21,High,Open
+TASK-0200,FIRM-100,AIS Discrepancy Review,2026-09-08,High,Completed
+TASK-0201,FIRM-001,Advance Tax Follow-up,2026-08-26,High,Open
+TASK-0202,FIRM-002,Tax Audit Checklist,2026-11-14,Medium,In Progress
+TASK-0203,FIRM-003,Form 16 Verification,2027-04-02,Medium,Open
+TASK-0204,FIRM-004,Tax Audit Checklist,2026-10-26,High,In Progress
+TASK-0205,FIRM-005,Advance Tax Follow-up,2026-08-20,Medium,In Progress
+TASK-0206,FIRM-006,Advance Tax Follow-up,2026-12-09,Medium,Completed
+TASK-0207,FIRM-007,Client Approval Pending,2026-12-12,High,Completed
+TASK-0208,FIRM-008,AIS Discrepancy Review,2026-11-14,High,Completed
+TASK-0209,FIRM-009,Client Approval Pending,2026-11-13,Low,In Progress
+TASK-0210,FIRM-010,Client Approval Pending,2027-04-09,Medium,Completed
+TASK-0211,FIRM-011,Form 16 Verification,2027-01-17,Medium,In Progress
+TASK-0212,FIRM-012,Client Approval Pending,2026-09-03,Low,In Progress
+TASK-0213,FIRM-013,Client Approval Pending,2026-07-01,Low,In Progress
+TASK-0214,FIRM-014,Client Approval Pending,2026-08-08,Low,In Progress
+TASK-0215,FIRM-015,AIS Discrepancy Review,2026-07-11,Low,In Progress
+TASK-0216,FIRM-016,Advance Tax Follow-up,2027-02-06,Medium,In Progress
+TASK-0217,FIRM-017,AIS Discrepancy Review,2026-08-12,Medium,Completed
+TASK-0218,FIRM-018,Tax Audit Checklist,2026-11-10,High,In Progress
+TASK-0219,FIRM-019,AIS Discrepancy Review,2027-02-26,High,In Progress
+TASK-0220,FIRM-020,Tax Audit Checklist,2026-10-07,Medium,Open
+TASK-0221,FIRM-021,AIS Discrepancy Review,2026-09-17,Medium,In Progress
+TASK-0222,FIRM-022,Form 16 Verification,2026-11-11,High,Completed
+TASK-0223,FIRM-023,Tax Audit Checklist,2026-10-26,High,Open
+TASK-0224,FIRM-024,Form 16 Verification,2026-08-14,Low,Open
+TASK-0225,FIRM-025,Client Approval Pending,2026-09-09,Medium,Open
+TASK-0226,FIRM-026,Advance Tax Follow-up,2027-02-02,Medium,Open
+TASK-0227,FIRM-027,AIS Discrepancy Review,2026-08-28,High,Open
+TASK-0228,FIRM-028,AIS Discrepancy Review,2026-10-16,Low,Completed
+TASK-0229,FIRM-029,AIS Discrepancy Review,2026-12-11,High,Completed
+TASK-0230,FIRM-030,Advance Tax Follow-up,2026-10-08,Medium,Open
+TASK-0231,FIRM-031,AIS Discrepancy Review,2026-10-09,Low,In Progress
+TASK-0232,FIRM-032,AIS Discrepancy Review,2026-12-09,Medium,Open
+TASK-0233,FIRM-033,Client Approval Pending,2026-07-18,Medium,Completed
+TASK-0234,FIRM-034,Tax Audit Checklist,2026-10-20,Medium,Completed
+TASK-0235,FIRM-035,Advance Tax Follow-up,2026-06-21,Low,In Progress
+TASK-0236,FIRM-036,Client Approval Pending,2026-09-20,High,Completed
+TASK-0237,FIRM-037,Client Approval Pending,2026-10-07,High,In Progress
+TASK-0238,FIRM-038,Advance Tax Follow-up,2026-08-12,High,Completed
+TASK-0239,FIRM-039,Tax Audit Checklist,2026-12-28,Low,Open
+TASK-0240,FIRM-040,Client Approval Pending,2026-12-26,High,Completed
+TASK-0241,FIRM-041,AIS Discrepancy Review,2026-10-09,High,In Progress
+TASK-0242,FIRM-042,Tax Audit Checklist,2026-11-28,Medium,Completed
+TASK-0243,FIRM-043,Tax Audit Checklist,2026-07-30,Low,In Progress
+TASK-0244,FIRM-044,Tax Audit Checklist,2026-08-26,Low,Completed
+TASK-0245,FIRM-045,Advance Tax Follow-up,2026-10-16,Low,Open
+TASK-0246,FIRM-046,Tax Audit Checklist,2027-02-16,High,Open
+TASK-0247,FIRM-047,AIS Discrepancy Review,2026-09-24,High,Completed
+TASK-0248,FIRM-048,Form 16 Verification,2026-07-31,High,In Progress
+TASK-0249,FIRM-049,AIS Discrepancy Review,2026-11-12,Medium,In Progress
+TASK-0250,FIRM-050,Client Approval Pending,2026-10-22,Medium,Open
+TASK-0251,FIRM-051,Tax Audit Checklist,2026-09-25,Low,In Progress
+TASK-0252,FIRM-052,Advance Tax Follow-up,2026-12-02,Low,Open
+TASK-0253,FIRM-053,Form 16 Verification,2026-09-05,Medium,Open
+TASK-0254,FIRM-054,Advance Tax Follow-up,2026-11-14,Low,In Progress
+TASK-0255,FIRM-055,Tax Audit Checklist,2026-11-01,High,Completed
+TASK-0256,FIRM-056,Client Approval Pending,2027-04-07,Low,Open
+TASK-0257,FIRM-057,Client Approval Pending,2026-12-12,Medium,In Progress
+TASK-0258,FIRM-058,Client Approval Pending,2027-03-17,Low,Open
+TASK-0259,FIRM-059,Form 16 Verification,2026-07-12,Low,Open
+TASK-0260,FIRM-060,Advance Tax Follow-up,2026-07-20,Low,Completed
+TASK-0261,FIRM-061,Form 16 Verification,2026-11-04,Low,Open
+TASK-0262,FIRM-062,Advance Tax Follow-up,2026-06-16,Low,In Progress
+TASK-0263,FIRM-063,Advance Tax Follow-up,2027-03-05,High,In Progress
+TASK-0264,FIRM-064,AIS Discrepancy Review,2027-04-04,High,Open
+TASK-0265,FIRM-065,Form 16 Verification,2026-09-26,High,In Progress
+TASK-0266,FIRM-066,Form 16 Verification,2027-03-08,Medium,Open
+TASK-0267,FIRM-067,Tax Audit Checklist,2026-07-12,Low,Completed
+TASK-0268,FIRM-068,Tax Audit Checklist,2026-12-11,Medium,In Progress
+TASK-0269,FIRM-069,Client Approval Pending,2027-02-04,Low,In Progress
+TASK-0270,FIRM-070,Form 16 Verification,2026-10-09,High,Completed
+TASK-0271,FIRM-071,Tax Audit Checklist,2026-10-03,High,Open
+TASK-0272,FIRM-072,Form 16 Verification,2027-04-08,High,Open
+TASK-0273,FIRM-073,Client Approval Pending,2026-07-11,High,Completed
+TASK-0274,FIRM-074,Tax Audit Checklist,2026-09-02,Medium,Open
+TASK-0275,FIRM-075,AIS Discrepancy Review,2026-08-24,High,Open
+TASK-0276,FIRM-076,Client Approval Pending,2026-07-25,Low,Open
+TASK-0277,FIRM-077,Advance Tax Follow-up,2026-10-25,High,Open
+TASK-0278,FIRM-078,AIS Discrepancy Review,2026-12-26,Low,Completed
+TASK-0279,FIRM-079,Tax Audit Checklist,2027-01-02,Medium,In Progress
+TASK-0280,FIRM-080,Client Approval Pending,2026-06-23,High,In Progress
+TASK-0281,FIRM-081,Client Approval Pending,2027-01-15,Medium,Open
+TASK-0282,FIRM-082,AIS Discrepancy Review,2027-02-05,Low,In Progress
+TASK-0283,FIRM-083,Form 16 Verification,2027-02-08,Low,Open
+TASK-0284,FIRM-084,Tax Audit Checklist,2027-04-07,Medium,In Progress
+TASK-0285,FIRM-085,Tax Audit Checklist,2026-10-07,High,In Progress
+TASK-0286,FIRM-086,AIS Discrepancy Review,2026-11-05,Low,Open
+TASK-0287,FIRM-087,Tax Audit Checklist,2027-04-03,Medium,In Progress
+TASK-0288,FIRM-088,Client Approval Pending,2026-11-12,Low,Open
+TASK-0289,FIRM-089,AIS Discrepancy Review,2026-09-12,Low,Open
+TASK-0290,FIRM-090,Advance Tax Follow-up,2027-04-05,Low,In Progress
+TASK-0291,FIRM-091,Form 16 Verification,2026-08-15,Low,In Progress
+TASK-0292,FIRM-092,Client Approval Pending,2026-12-21,Low,Open
+TASK-0293,FIRM-093,Client Approval Pending,2027-02-25,Medium,Completed
+TASK-0294,FIRM-094,Advance Tax Follow-up,2026-07-08,Medium,Completed
+TASK-0295,FIRM-095,Client Approval Pending,2026-08-24,Low,In Progress
+TASK-0296,FIRM-096,Tax Audit Checklist,2026-10-12,High,In Progress
+TASK-0297,FIRM-097,Form 16 Verification,2026-08-09,Low,Open
+TASK-0298,FIRM-098,AIS Discrepancy Review,2026-07-05,Low,In Progress
+TASK-0299,FIRM-099,Client Approval Pending,2026-08-13,Low,Completed
+TASK-0300,FIRM-100,Tax Audit Checklist,2027-02-25,Low,In Progress
+TASK-0301,FIRM-001,Client Approval Pending,2027-01-10,Low,Open
+TASK-0302,FIRM-002,Tax Audit Checklist,2026-11-22,Low,Completed
+TASK-0303,FIRM-003,Client Approval Pending,2027-03-17,High,Open
+TASK-0304,FIRM-004,Advance Tax Follow-up,2026-12-15,High,In Progress
+TASK-0305,FIRM-005,Client Approval Pending,2026-09-14,High,In Progress
+TASK-0306,FIRM-006,Form 16 Verification,2026-06-25,Medium,Completed
+TASK-0307,FIRM-007,Client Approval Pending,2026-11-05,Medium,In Progress
+TASK-0308,FIRM-008,AIS Discrepancy Review,2027-01-13,Low,Completed
+TASK-0309,FIRM-009,Client Approval Pending,2026-11-11,High,Completed
+TASK-0310,FIRM-010,Advance Tax Follow-up,2026-10-07,Medium,Open
+TASK-0311,FIRM-011,Tax Audit Checklist,2027-03-03,High,Open
+TASK-0312,FIRM-012,Advance Tax Follow-up,2026-07-29,Medium,Completed
+TASK-0313,FIRM-013,Tax Audit Checklist,2026-12-24,High,Open
+TASK-0314,FIRM-014,Tax Audit Checklist,2027-03-22,Low,Open
+TASK-0315,FIRM-015,Advance Tax Follow-up,2026-06-20,Medium,Completed
+TASK-0316,FIRM-016,Form 16 Verification,2026-06-28,Low,In Progress
+TASK-0317,FIRM-017,AIS Discrepancy Review,2026-09-16,High,In Progress
+TASK-0318,FIRM-018,Advance Tax Follow-up,2026-08-22,Medium,In Progress
+TASK-0319,FIRM-019,Tax Audit Checklist,2026-11-04,High,Open
+TASK-0320,FIRM-020,Tax Audit Checklist,2026-08-24,Medium,Completed
+TASK-0321,FIRM-021,Form 16 Verification,2026-08-03,Low,In Progress
+TASK-0322,FIRM-022,Tax Audit Checklist,2026-08-16,Low,Completed
+TASK-0323,FIRM-023,Form 16 Verification,2026-07-12,Medium,In Progress
+TASK-0324,FIRM-024,Form 16 Verification,2026-11-29,High,Open
+TASK-0325,FIRM-025,Form 16 Verification,2026-07-31,High,Completed
+TASK-0326,FIRM-026,Advance Tax Follow-up,2027-01-13,Low,Completed
+TASK-0327,FIRM-027,AIS Discrepancy Review,2026-10-21,High,Open
+TASK-0328,FIRM-028,Tax Audit Checklist,2026-09-16,Low,Completed
+TASK-0329,FIRM-029,Client Approval Pending,2026-07-16,Medium,Open
+TASK-0330,FIRM-030,Tax Audit Checklist,2026-12-16,Medium,Open
+TASK-0331,FIRM-031,Client Approval Pending,2026-11-09,Low,In Progress
+TASK-0332,FIRM-032,Client Approval Pending,2026-10-06,Medium,Open
+TASK-0333,FIRM-033,AIS Discrepancy Review,2027-03-20,High,In Progress
+TASK-0334,FIRM-034,Form 16 Verification,2026-06-26,High,Completed
+TASK-0335,FIRM-035,Tax Audit Checklist,2026-07-30,High,In Progress
+TASK-0336,FIRM-036,Client Approval Pending,2026-12-01,Low,In Progress
+TASK-0337,FIRM-037,Tax Audit Checklist,2027-04-05,High,Completed
+TASK-0338,FIRM-038,Form 16 Verification,2026-12-08,Low,Open
+TASK-0339,FIRM-039,Tax Audit Checklist,2026-11-24,Medium,Open
+TASK-0340,FIRM-040,Form 16 Verification,2026-06-29,High,In Progress
+TASK-0341,FIRM-041,Form 16 Verification,2026-07-23,High,In Progress
+TASK-0342,FIRM-042,AIS Discrepancy Review,2026-12-06,Medium,In Progress
+TASK-0343,FIRM-043,Advance Tax Follow-up,2027-01-30,Low,In Progress
+TASK-0344,FIRM-044,Tax Audit Checklist,2026-12-23,High,In Progress
+TASK-0345,FIRM-045,Client Approval Pending,2026-07-14,Low,Completed
+TASK-0346,FIRM-046,AIS Discrepancy Review,2027-03-01,High,Completed
+TASK-0347,FIRM-047,Advance Tax Follow-up,2026-09-18,High,In Progress
+TASK-0348,FIRM-048,Advance Tax Follow-up,2027-01-08,High,In Progress
+TASK-0349,FIRM-049,Form 16 Verification,2026-11-13,Medium,In Progress
+TASK-0350,FIRM-050,Form 16 Verification,2027-01-15,High,Completed
+TASK-0351,FIRM-051,AIS Discrepancy Review,2027-01-13,Low,In Progress
+TASK-0352,FIRM-052,Advance Tax Follow-up,2027-01-18,Medium,In Progress
+TASK-0353,FIRM-053,Client Approval Pending,2026-10-01,Medium,In Progress
+TASK-0354,FIRM-054,Form 16 Verification,2027-02-27,Low,Completed
+TASK-0355,FIRM-055,Form 16 Verification,2026-09-06,Low,Open
+TASK-0356,FIRM-056,Form 16 Verification,2027-02-01,Medium,Completed
+TASK-0357,FIRM-057,AIS Discrepancy Review,2026-11-27,Low,Completed
+TASK-0358,FIRM-058,Advance Tax Follow-up,2026-08-13,Medium,Open
+TASK-0359,FIRM-059,Advance Tax Follow-up,2026-08-07,High,In Progress
+TASK-0360,FIRM-060,AIS Discrepancy Review,2026-09-13,High,In Progress
+TASK-0361,FIRM-061,Client Approval Pending,2026-11-08,High,Open
+TASK-0362,FIRM-062,Advance Tax Follow-up,2027-01-15,Medium,Completed
+TASK-0363,FIRM-063,Form 16 Verification,2026-08-19,High,In Progress
+TASK-0364,FIRM-064,AIS Discrepancy Review,2026-11-03,Low,Completed
+TASK-0365,FIRM-065,Form 16 Verification,2027-02-27,High,Completed
+TASK-0366,FIRM-066,Tax Audit Checklist,2027-01-15,High,In Progress
+TASK-0367,FIRM-067,Advance Tax Follow-up,2026-07-28,High,Completed
+TASK-0368,FIRM-068,Tax Audit Checklist,2027-03-22,Low,Completed
+TASK-0369,FIRM-069,Client Approval Pending,2027-03-30,High,Completed
+TASK-0370,FIRM-070,Client Approval Pending,2026-12-15,Low,Open
+TASK-0371,FIRM-071,AIS Discrepancy Review,2026-11-29,High,In Progress
+TASK-0372,FIRM-072,Tax Audit Checklist,2026-08-14,High,Open
+TASK-0373,FIRM-073,AIS Discrepancy Review,2026-09-28,Low,In Progress
+TASK-0374,FIRM-074,AIS Discrepancy Review,2026-08-08,Low,Completed
+TASK-0375,FIRM-075,Tax Audit Checklist,2027-03-21,High,Open
+TASK-0376,FIRM-076,Advance Tax Follow-up,2027-03-02,High,Open
+TASK-0377,FIRM-077,Form 16 Verification,2026-07-11,Low,Completed
+TASK-0378,FIRM-078,Client Approval Pending,2027-02-23,High,Completed
+TASK-0379,FIRM-079,Tax Audit Checklist,2026-10-11,High,In Progress
+TASK-0380,FIRM-080,AIS Discrepancy Review,2027-01-14,Medium,In Progress
+TASK-0381,FIRM-081,Tax Audit Checklist,2027-04-11,Medium,Open
+TASK-0382,FIRM-082,Tax Audit Checklist,2027-01-19,Low,Completed
+TASK-0383,FIRM-083,Client Approval Pending,2027-04-03,High,Open
+TASK-0384,FIRM-084,Form 16 Verification,2026-11-14,Low,Completed
+TASK-0385,FIRM-085,Form 16 Verification,2027-03-13,Medium,Open
+TASK-0386,FIRM-086,Advance Tax Follow-up,2027-01-21,Medium,Open
+TASK-0387,FIRM-087,Client Approval Pending,2026-08-31,Medium,Open
+TASK-0388,FIRM-088,AIS Discrepancy Review,2026-07-06,Low,Completed
+TASK-0389,FIRM-089,Advance Tax Follow-up,2026-10-21,Medium,Completed
+TASK-0390,FIRM-090,Tax Audit Checklist,2027-02-09,High,In Progress
+TASK-0391,FIRM-091,Tax Audit Checklist,2026-09-10,Medium,Open
+TASK-0392,FIRM-092,Tax Audit Checklist,2027-03-23,Medium,Completed
+TASK-0393,FIRM-093,Tax Audit Checklist,2026-11-27,Low,In Progress
+TASK-0394,FIRM-094,Client Approval Pending,2026-11-27,Low,In Progress
+TASK-0395,FIRM-095,Tax Audit Checklist,2027-03-26,High,Open
+TASK-0396,FIRM-096,Client Approval Pending,2026-07-14,Medium,Completed
+TASK-0397,FIRM-097,Advance Tax Follow-up,2027-01-14,Medium,In Progress
+TASK-0398,FIRM-098,Advance Tax Follow-up,2026-10-19,Low,Open
+TASK-0399,FIRM-099,Client Approval Pending,2026-12-12,Medium,Completed
+TASK-0400,FIRM-100,Client Approval Pending,2026-11-04,High,Open
+TASK-0401,FIRM-001,Client Approval Pending,2026-11-15,Low,Open
+TASK-0402,FIRM-002,Form 16 Verification,2026-10-24,Medium,Completed
+TASK-0403,FIRM-003,Tax Audit Checklist,2027-01-10,High,Completed
+TASK-0404,FIRM-004,Tax Audit Checklist,2026-07-31,High,Open
+TASK-0405,FIRM-005,Form 16 Verification,2026-07-27,Medium,Completed
+TASK-0406,FIRM-006,AIS Discrepancy Review,2026-06-29,High,In Progress
+TASK-0407,FIRM-007,Form 16 Verification,2026-08-13,Medium,Open
+TASK-0408,FIRM-008,Tax Audit Checklist,2026-06-30,Low,Open
+TASK-0409,FIRM-009,Advance Tax Follow-up,2026-10-16,Low,Completed
+TASK-0410,FIRM-010,Form 16 Verification,2027-02-20,Medium,Completed
+TASK-0411,FIRM-011,Client Approval Pending,2026-09-17,Low,Open
+TASK-0412,FIRM-012,Advance Tax Follow-up,2027-02-23,High,Completed
+TASK-0413,FIRM-013,Tax Audit Checklist,2026-11-21,Low,In Progress
+TASK-0414,FIRM-014,Tax Audit Checklist,2027-02-13,Medium,Open
+TASK-0415,FIRM-015,AIS Discrepancy Review,2026-09-22,Medium,Open
+TASK-0416,FIRM-016,Form 16 Verification,2026-09-23,Medium,Open
+TASK-0417,FIRM-017,Client Approval Pending,2027-02-16,High,Open
+TASK-0418,FIRM-018,Advance Tax Follow-up,2026-09-07,High,Completed
+TASK-0419,FIRM-019,Client Approval Pending,2027-01-03,High,Open
+TASK-0420,FIRM-020,Tax Audit Checklist,2026-09-10,High,Open
+TASK-0421,FIRM-021,Advance Tax Follow-up,2026-09-25,High,Completed
+TASK-0422,FIRM-022,AIS Discrepancy Review,2027-03-24,High,In Progress
+TASK-0423,FIRM-023,Tax Audit Checklist,2026-08-04,Low,In Progress
+TASK-0424,FIRM-024,Tax Audit Checklist,2026-10-11,Low,In Progress
+TASK-0425,FIRM-025,Client Approval Pending,2026-11-28,Medium,Completed
+TASK-0426,FIRM-026,Client Approval Pending,2026-09-08,Low,Open
+TASK-0427,FIRM-027,Client Approval Pending,2026-10-28,Medium,Open
+TASK-0428,FIRM-028,Client Approval Pending,2027-01-03,Low,Completed
+TASK-0429,FIRM-029,Form 16 Verification,2026-06-22,High,In Progress
+TASK-0430,FIRM-030,Advance Tax Follow-up,2027-02-05,Low,Open
+TASK-0431,FIRM-031,Advance Tax Follow-up,2027-01-20,High,In Progress
+TASK-0432,FIRM-032,Client Approval Pending,2026-12-09,High,In Progress
+TASK-0433,FIRM-033,Tax Audit Checklist,2026-10-03,Medium,In Progress
+TASK-0434,FIRM-034,AIS Discrepancy Review,2026-11-25,Medium,Completed
+TASK-0435,FIRM-035,Advance Tax Follow-up,2026-08-03,Medium,Completed
+TASK-0436,FIRM-036,Form 16 Verification,2026-11-07,Medium,Completed
+TASK-0437,FIRM-037,Advance Tax Follow-up,2026-10-31,Low,Completed
+TASK-0438,FIRM-038,AIS Discrepancy Review,2026-09-26,High,Completed
+TASK-0439,FIRM-039,Tax Audit Checklist,2026-07-02,Low,Open
+TASK-0440,FIRM-040,Client Approval Pending,2026-10-07,Medium,Completed
+TASK-0441,FIRM-041,Client Approval Pending,2027-02-09,Low,Completed
+TASK-0442,FIRM-042,Tax Audit Checklist,2027-04-10,High,Open
+TASK-0443,FIRM-043,AIS Discrepancy Review,2026-08-03,Low,Completed
+TASK-0444,FIRM-044,Form 16 Verification,2026-09-09,Low,In Progress
+TASK-0445,FIRM-045,AIS Discrepancy Review,2026-10-19,Medium,In Progress
+TASK-0446,FIRM-046,Advance Tax Follow-up,2026-10-10,Medium,Open
+TASK-0447,FIRM-047,Form 16 Verification,2027-03-26,Low,Open
+TASK-0448,FIRM-048,Client Approval Pending,2027-03-02,Medium,Open
+TASK-0449,FIRM-049,Client Approval Pending,2026-10-01,High,In Progress
+TASK-0450,FIRM-050,AIS Discrepancy Review,2026-06-26,High,Open
+TASK-0451,FIRM-051,AIS Discrepancy Review,2027-02-11,Low,Completed
+TASK-0452,FIRM-052,Tax Audit Checklist,2026-09-05,Medium,In Progress
+TASK-0453,FIRM-053,Tax Audit Checklist,2026-11-02,Low,In Progress
+TASK-0454,FIRM-054,Advance Tax Follow-up,2027-03-04,Medium,Completed
+TASK-0455,FIRM-055,Form 16 Verification,2027-01-13,Low,Completed
+TASK-0456,FIRM-056,Advance Tax Follow-up,2027-03-06,Medium,Open
+TASK-0457,FIRM-057,Tax Audit Checklist,2027-03-21,Low,Open
+TASK-0458,FIRM-058,Tax Audit Checklist,2026-10-04,Low,Completed
+TASK-0459,FIRM-059,AIS Discrepancy Review,2027-02-13,High,In Progress
+TASK-0460,FIRM-060,Form 16 Verification,2026-06-18,High,In Progress
+TASK-0461,FIRM-061,Tax Audit Checklist,2026-11-16,Low,Completed
+TASK-0462,FIRM-062,AIS Discrepancy Review,2027-02-04,High,Completed
+TASK-0463,FIRM-063,Form 16 Verification,2027-03-27,Medium,Open
+TASK-0464,FIRM-064,Client Approval Pending,2026-12-07,Low,Completed
+TASK-0465,FIRM-065,Tax Audit Checklist,2026-12-17,High,Completed
+TASK-0466,FIRM-066,Form 16 Verification,2026-12-09,Medium,Completed
+TASK-0467,FIRM-067,AIS Discrepancy Review,2027-01-16,Medium,Open
+TASK-0468,FIRM-068,AIS Discrepancy Review,2026-08-02,Low,Completed
+TASK-0469,FIRM-069,Client Approval Pending,2027-02-09,Low,Open
+TASK-0470,FIRM-070,Advance Tax Follow-up,2026-11-08,Low,In Progress
+TASK-0471,FIRM-071,Advance Tax Follow-up,2026-09-08,Medium,Completed
+TASK-0472,FIRM-072,AIS Discrepancy Review,2027-02-13,Low,Completed
+TASK-0473,FIRM-073,Form 16 Verification,2027-01-31,High,Open
+TASK-0474,FIRM-074,Form 16 Verification,2027-03-15,Low,Open
+TASK-0475,FIRM-075,Form 16 Verification,2026-10-14,Low,Open
+TASK-0476,FIRM-076,Advance Tax Follow-up,2027-03-26,Medium,In Progress
+TASK-0477,FIRM-077,Advance Tax Follow-up,2026-11-05,Low,Open
+TASK-0478,FIRM-078,Advance Tax Follow-up,2027-04-11,Low,Open
+TASK-0479,FIRM-079,AIS Discrepancy Review,2026-07-12,Medium,Open
+TASK-0480,FIRM-080,Form 16 Verification,2026-11-26,Low,Open
+TASK-0481,FIRM-081,Form 16 Verification,2026-11-12,High,Open
+TASK-0482,FIRM-082,Advance Tax Follow-up,2027-03-06,Low,Open
+TASK-0483,FIRM-083,Advance Tax Follow-up,2026-08-13,Low,Open
+TASK-0484,FIRM-084,Client Approval Pending,2026-12-22,Medium,Open
+TASK-0485,FIRM-085,Tax Audit Checklist,2026-11-25,Medium,Completed
+TASK-0486,FIRM-086,Client Approval Pending,2026-11-03,High,Completed
+TASK-0487,FIRM-087,AIS Discrepancy Review,2026-06-22,Low,Completed
+TASK-0488,FIRM-088,Advance Tax Follow-up,2026-07-25,Low,Open
+TASK-0489,FIRM-089,Tax Audit Checklist,2027-02-01,High,Completed
+TASK-0490,FIRM-090,AIS Discrepancy Review,2026-08-07,High,Completed
+TASK-0491,FIRM-091,Form 16 Verification,2026-09-16,Low,Open
+TASK-0492,FIRM-092,Form 16 Verification,2026-08-17,High,Open
+TASK-0493,FIRM-093,Advance Tax Follow-up,2026-09-08,Medium,Open
+TASK-0494,FIRM-094,Client Approval Pending,2026-10-13,High,Completed
+TASK-0495,FIRM-095,Client Approval Pending,2026-09-27,High,Open
+TASK-0496,FIRM-096,Form 16 Verification,2026-09-18,Medium,In Progress
+TASK-0497,FIRM-097,Form 16 Verification,2026-07-23,Low,Completed
+TASK-0498,FIRM-098,Tax Audit Checklist,2027-01-23,Medium,Completed
+TASK-0499,FIRM-099,Advance Tax Follow-up,2026-08-24,Medium,Completed
+TASK-0500,FIRM-100,Form 16 Verification,2026-12-10,High,Completed

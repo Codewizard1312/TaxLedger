@@ -1,0 +1,23 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - DEMO_MODE=true
+      - JWT_SECRET=local-dev-change-in-prod
+      - CORS_ORIGINS=http://localhost:3000
+  web:
+    image: node:22-alpine
+    working_dir: /app/apps/web
+    volumes:
+      - ./apps/web:/app/apps/web
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    command: sh -c "npm install && npm run build && npm start"
+    depends_on:
+      - api

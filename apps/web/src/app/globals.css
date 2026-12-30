@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F8FAFC;
+  --surface: #FFFFFF;
+  --surface-muted: #F1F5F9;
+  --border: #E2E8F0;
+  --text: #0F172A;
+  --text-muted: #64748B;
+  --sidebar-bg: #0B1220;
+  --sidebar-hover: #141E33;
+  --sidebar-border: #1E293B;
+  --accent: #059669;
+  --accent-soft: #ECFDF5;
+}
+
+.dark {
+  --bg: #070C17;
+  --surface: #0F172A;
+  --surface-muted: #162033;
+  --border: #1E293B;
+  --text: #F8FAFC;
+  --text-muted: #94A3B8;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.tl-input {
+  width: 100%;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.tl-input:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+}
+
+.tl-btn-primary {
+  background: #059669;
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: 9px;
+  padding: 0.55rem 1rem;
+  font-size: 0.875rem;
+  transition: background 0.15s, transform 0.1s;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+}
+.tl-btn-primary:hover { background: #047857; }
+.tl-btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.tl-btn-secondary {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  font-weight: 500;
+  border-radius: 9px;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.tl-btn-secondary:hover { background: var(--surface-muted); }
+
+/* Thin crisp scrollbars */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.35); border-radius: 999px; }
+::-webkit-scrollbar-track { background: transparent; }

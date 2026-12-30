@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-30",
+  "seed": 20261230,
+  "watermark": "DEMO - NOT FOR OFFICIAL USE",
+  "counts": {
+    "ca_firms": 100,
+    "taxpayers": 1000,
+    "salary_records": 5000,
+    "capital_gains_txns": 10000,
+    "bank_interest_records": 5000,
+    "tds_tcs_records": 10000,
+    "deduction_records": 2000,
+    "itr_records": 1000,
+    "compliance_tasks": 500,
+    "synthetic_documents": 50
+  }
+}

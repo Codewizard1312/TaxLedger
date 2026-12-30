@@ -1,0 +1,7 @@
+asset_type,description,acquisition_date,disposal_date,acquisition_cost,sale_consideration,transfer_expenses,stt_paid
+vda,DEMO-SEC-43-0,2024-02-10,2026-08-18,249640,296217,250,true
+listed_equity,DEMO-SEC-43-1,2024-02-10,2026-08-18,173203,235522,250,true
+vda,DEMO-SEC-43-2,2024-02-10,2026-08-18,227614,208288,250,true
+equity_mf,DEMO-SEC-43-3,2024-02-10,2026-08-18,241178,297692,250,true
+gold,DEMO-SEC-43-4,2024-02-10,2026-08-18,40560,41926,250,true
+vda,DEMO-SEC-43-5,2024-02-10,2026-08-18,85196,115098,250,true
