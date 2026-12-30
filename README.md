@@ -9,6 +9,13 @@
 [![CI](https://github.com/Codewizard1312/TaxLedger/actions/workflows/ci.yml/badge.svg)](https://github.com/Codewizard1312/TaxLedger/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
 
+## Live Deployment (Free Tier)
+
+- **Web Application**: https://taxledger.vercel.app
+- **Backend API**: https://taxledger-api.vercel.app
+- **OpenAPI Docs**: https://taxledger-api.vercel.app/docs
+- **GitHub Repository**: https://github.com/Codewizard1312/TaxLedger
+
 ## Overview
 
 TaxLedger delivers an end-to-end Chartered Accountant workflow supporting both the **Income Tax Act, 1961** (`FY 2023–24`, `FY 2024–25`, `FY 2025–26`) and the **Income-tax Act, 2025** (`TY 2026–27`, effective 1 April 2026). All authoritative tax calculations are performed by a deterministic pure-Python **`Decimal` computation engine** (zero floating-point arithmetic, **98% automated test coverage**).
